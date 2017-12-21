@@ -7,6 +7,8 @@ A set of interactive and cross-platform bioinformatics tools for the Extraction 
 
 **1. Match Barcodes (MB)**
 
+![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_matchbarcodes_za.png)
+
 * MB provide following features: 
 * Adding forward and reverse adapter sequences at the start and end of sequence
 * Adding multiple (comma separated) forward and reverse barcodes, at the start and end of sequence 
@@ -15,19 +17,19 @@ A set of interactive and cross-platform bioinformatics tools for the Extraction 
 * Consider complete or specific regions for analysis by setting maximum start and end base pairs limit for the forward and reverse directions
 * Calculate false-positive and actual positive number 
 * Press “Start Analysis” button to filter out:
-a.	mismatched sequences
-b.	matched sequences to any of the input sequence adapters
-c.	matched sequences to the paired end sequence adapters
-d.	matched sequences to any of the input barcode
-e.	matched sequences to paired sequence barcodes
-f.	Combinations of extracted sequences based on common and distinct barcodes. 
+* * a.	mismatched sequences
+* * b.	matched sequences to any of the input sequence adapters
+* * c.	matched sequences to the paired end sequence adapters
+* * d.	matched sequences to any of the input barcode
+* * e.	matched sequences to paired sequence barcodes
+* * f.	Combinations of extracted sequences based on common and distinct barcodes. 
 
 * Demultiplex target regions in one or multiple files in following formats:
-a.	“CSV”, 
-b.	“FASTA” (single-line description starting with a “>” sign, followed by one/multiple lines of sequence data),
-c.	“FASTQ” (structure based one/multiple sets of four lines: first begins with “@” sign and third with “+” sign and both are for optional description, second contains nucleotide sequence and fourth comprises of ASCII encoded Phred quality score for each nucleotide).
+* * a.	“CSV”, 
+* * b.	“FASTA” (single-line description starting with a “>” sign, followed by one/multiple lines of sequence data),
+* * c.	“FASTQ” (structure based one/multiple sets of four lines: first begins with “@” sign and third with “+” sign and both are for optional description, second contains nucleotide sequence and fourth comprises of ASCII encoded Phred quality score for each nucleotide).
 
-![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_matchbarcodes_za.png)
+
 
 **2. Scratch Barcodes (SB)**
 ![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_scratchbarcodes_za.png)
