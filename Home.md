@@ -6,7 +6,10 @@ A set of interactive and cross-platform bioinformatics tools for the Extraction 
 ![msb_main](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_main_za.png)
 
 **1. Match Barcodes (MB)**
-
+![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_matchbarcodes_za.png)
 
 **2. Scratch Barcodes**
+![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_scratchbarcodes_za.png)
 
+**Contact:**
+Asst. Prof. Dr. Zeeshan Ahmed
