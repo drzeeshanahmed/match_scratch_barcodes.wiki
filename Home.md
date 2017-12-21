@@ -12,4 +12,4 @@ A set of interactive and cross-platform bioinformatics tools for the Extraction 
 ![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_scratchbarcodes_za.png)
 
 **Contact:**
-Asst. Prof. Dr. Zeeshan Ahmed
+* Asst. Prof. Dr. Zeeshan Ahmed
