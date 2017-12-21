@@ -48,6 +48,9 @@ MB provide following features:
 * * * iii.	matched reads with all four sequence adapters 
 * * * d.	export results in “CSV” format.
 
+**Publication:**
+* [Z. Ahmed, C. Y Ngan. Match & Scratch Barcodes: Tools for the Demultiplexing and Extraction of Target Sequences from PacBio Amplicon Data. Nature Methods, Nature Publishing Group, 2017](https://www.nature.com/app_notes/nmeth/2017/170905/pdf/an9837.pdf)
+
 **Team MSB:**
 * Asst. Prof. Dr. Zeeshan Ahmed
 * Dr. Chew Yee Ngan (The Jackson Laboratory, USA)
