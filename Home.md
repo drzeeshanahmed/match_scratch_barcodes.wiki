@@ -9,7 +9,7 @@ A set of interactive and cross-platform bioinformatics tools for the Extraction 
 
 ![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_matchbarcodes_za.png)
 
-* MB provide following features: 
+MB provide following features: 
 * Adding forward and reverse adapter sequences at the start and end of sequence
 * Adding multiple (comma separated) forward and reverse barcodes, at the start and end of sequence 
 * Loading FASTQ file (input, amplicon data) 
