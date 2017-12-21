@@ -34,5 +34,19 @@ MB provide following features:
 **2. Scratch Barcodes (SB)**
 ![](https://github.com/drzeeshanahmed/match_scratch_barcodes/blob/master/msb_zwei/msb_scratchbarcodes_za.png)
 
+* SB provide following features:
+* Read any number of FASTQ files as input 
+* Match maximum four combinations of sequence adapters. 
+* Directly match sequences as well as match in an order, 
+* It matches first set of combinations with reads and matches second with only mismatched reads and accordingly for subsequent others. 
+* Allows user to 
+* * a.	add adapter sequences, 
+* * b.	load FASTQ files, 
+* * c.	analyze and report results: 
+* * * i.	total number of reads, 
+* * * ii.	total mismatched reads, 
+* * * iii.	matched reads with all four sequence adapters 
+* * * d.	export results in “CSV” format.
+
 **Contact:**
 * Asst. Prof. Dr. Zeeshan Ahmed
