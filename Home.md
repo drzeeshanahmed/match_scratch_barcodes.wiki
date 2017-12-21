@@ -48,5 +48,6 @@ MB provide following features:
 * * * iii.	matched reads with all four sequence adapters 
 * * * d.	export results in “CSV” format.
 
-**Contact:**
+**Team MSB:**
 * Asst. Prof. Dr. Zeeshan Ahmed
+* Dr. Chew Yee Ngan (The Jackson Laboratory, USA)
