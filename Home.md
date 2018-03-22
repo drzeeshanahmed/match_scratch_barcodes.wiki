@@ -51,6 +51,6 @@ MB provide following features:
 **Publication:**
 * [Z. Ahmed, C. Y Ngan. Match & Scratch Barcodes: Tools for the Demultiplexing and Extraction of Target Sequences from PacBio Amplicon Data. Nature Methods, Nature Publishing Group, 2017](https://www.nature.com/app_notes/nmeth/2017/170905/pdf/an9837.pdf)
 
-**Team MSB:**
+**Contact:**
 * Asst. Prof. Dr. Zeeshan Ahmed
-* Dr. Chew Yee Ngan (The Jackson Laboratory, USA)
+* zahmed@uchc.edu
